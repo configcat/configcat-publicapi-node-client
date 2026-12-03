@@ -1,6 +1,6 @@
 {
     "name": "configcat-publicapi-node-client",
-    "version": "3.5.0",
+    "version": "3.5.1",
     "description": "NodeJS client for configcat-publicapi-node-client",
     "license": "MIT",
     "main": "dist/index.js",
@@ -10,8 +10,8 @@
         "build": "tsc"
     },
     "dependencies": {
-        "bluebird": "^3.5.0",
-        "axios": "1.18.1"
+        "axios": "1.22.0",
+        "bluebird": "^3.5.0"
     },
     "devDependencies": {
         "@types/bluebird": "^3.5.33",
